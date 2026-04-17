@@ -5,25 +5,29 @@
 #include <stdbool.h>
 #include "mm.h"
 
-
-#define MST_PRIM             0
-#define MST_KRUSKAL          1
-#define MST_SOLLIN           2
-#define MST_SOLLIN_PARALLEL  3
+#define MST_PRIM 0
+#define MST_KRUSKAL 1
+#define MST_SOLLIN 2
+#define MST_SOLLIN_PARALLEL 3
 
 // here i opted to use the standard dbl max so that the INF definition is arch independent
 #define MST_INF __DBL_MAX__
 
-typedef struct graph_egde { int u, v; double w; } graph_edge;
+typedef struct graph_egde
+{
+  int u, v;
+  double w;
+} graph_edge;
 
-struct mst_result {
-    int num_edges;
-    graph_edge *edges;
-    // actual mst resulting weight
-    double total_weight;
-    int mst_type;
-    // wall-clock execution time of the algorithm in milliseconds
-    double exec_time_ms;
+struct mst_result
+{
+  int num_edges;
+  graph_edge *edges;
+  // actual mst resulting weight
+  double total_weight;
+  int mst_type;
+  // wall-clock execution time of the algorithm in milliseconds
+  double exec_time_ms;
 };
 
 struct mst_result *new_mst_result(const int N, const int mst_type);

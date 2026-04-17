@@ -6,16 +6,18 @@
 #ifndef _BIN_HEAP_H_
 #define _BIN_HEAP_H_
 
-typedef struct bin_heap_node {
-    int vertex;
-    double key;
+typedef struct bin_heap_node
+{
+  int vertex;
+  double key;
 } BinHeapNode;
 
-typedef struct bin_heap {
-    BinHeapNode *data;
-    int *pos;       // pos[vertex] = index in heap array
-    int size;
-    int capacity;
+typedef struct bin_heap
+{
+  BinHeapNode *data;
+  int *pos; // pos[vertex] = index in heap array
+  int size;
+  int capacity;
 } BinHeap;
 
 BinHeap *bin_heap_create(int capacity);

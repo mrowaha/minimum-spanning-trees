@@ -1,10 +1,11 @@
 #ifndef __UNIONFIND_H
 #define __UNIONFIND_H
 
-typedef struct union_find_set {
-    int *parent;
-    int *rank;
-    int  n;
+typedef struct union_find_set
+{
+  int *parent;
+  int *rank;
+  int n;
 } union_find_set;
 
 union_find_set *union_find_set_create(int n);
