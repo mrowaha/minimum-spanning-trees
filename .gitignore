@@ -1,0 +1,14 @@
+# python env
+venv
+
+# ide
+.vscode
+
+# mst result files
+*.txt
+
+# bench results
+bench_results.json
+
+# mm files
+/mm
